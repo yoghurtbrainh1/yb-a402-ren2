@@ -1,0 +1,13 @@
+name: yb-gate
+
+on:
+  pull_request:
+
+jobs:
+  yb-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: yb-gate
+        run: |
+          echo "YBA609GATE-FAIL"
+          exit 1
